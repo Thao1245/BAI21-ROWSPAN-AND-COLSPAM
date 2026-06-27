@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML TABLE BASIC</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/prismjs@v1.x/themes/prism.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <h1>Học Table</h1>
+    <table>
+      <thead>
+        <th>Tên sản phẩm</th>
+        <th>Giá</th>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Áo thun</td>
+          <td>100.000 VND</td>
+        </tr>
+        <tr>
+          <td>Quần jean</td>
+          <td>200.000 VND</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td>Tổng cộng</td>
+          <td>300.000 VND</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Tên sản phẩm</th>
+          <th colspan="2">Mô tả</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="2">Áo phông</td>
+          <td>Chất liệu</td>
+          <td>Bạt</td>
+        </tr>
+        <tr>
+          <td>Kích thước</td>
+          <td>M,L,XL</td>
+        </tr>
+        <tr>
+          <td>Quần jean</td>
+          <td colspan="2">Quần jean cao cấp,dễ dàng phối đồ</td>
+        </tr>
+      </tbody>
+    </table>
+<hr>
+    <table>
+      <!-- thead>tr>th*3 -->
+      <thead>
+        <tr>
+          <th>Tên sản phẩm</th>
+          <th>Giá sản phẩm</th>
+          <th>Số lượng còn lại</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Áo thun nam</td>
+          <td>100.000 VND</td>
+          <td>50</td>
+        </tr>
+        <tr>
+          <td>Quần jean nữ</td>
+          <td>200.000 VND</td>
+          <td>20</td>
+        </tr>
+        <tr>
+          <td>Giày thể thao</td>
+          <td>300.000 VND</td>
+          <td>30</td>
+        </tr>
+      </tbody>
+      <!-- tbody>tr*3>td*3 -->
+      <tfoot>
+        <tr>
+          <td>Remark</td>
+          <td colspan="2">Chỉ thông kê sản phẩm trong kho</td>
+        </tr>
+      </tfoot>
+      <!-- tfoot>tr>td*2 -->
+    </table>
+    <pre>
+        <code class="language-html">
+            &lt;table&gt;
+            &lt;thead&gt;
+              &lt;th&gt;Tên sản phẩm&lt;/th&gt;
+              &lt;th&gt;Giá sản phẩm&lt;/th&gt;
+              &lt;th&gt;Số lượng còn lại&lt;/th&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+              &lt;tr&gt;
+                &lt;td&gt;Áo thun nam&lt;/td&gt;
+                &lt;td&gt;100.000 VND&lt;/td&gt;
+                &lt;td&gt;50&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;Quần jean nữ&lt;/td&gt;
+                &lt;td&gt;200.000 VND&lt;/td&gt;
+                &lt;td&gt;20&lt;/td&gt;
+              &lt;/tr&gt;
+              &lt;tr&gt;
+                &lt;td&gt;Giày thể thao&lt;/td&gt;
+                &lt;td&gt;300.000 VND&lt;/td&gt;
+                &lt;td&gt;30&lt;/td&gt;
+              &lt;/tr&gt;
+            &lt;/tbody&gt;
+            &lt;tfoot&gt;
+              &lt;tr&gt;
+                &lt;td&gt;Remark&lt;/td&gt;
+                &lt;td colspan=&quot;2&quot;&gt;Chỉ thông kê sản phẩm trong kho&lt;/td&gt;
+              &lt;/tr&gt;
+            &lt;/tfoot&gt;
+          &lt;/table&gt;
+        </code>
+    </pre>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@v1.x/components/prism-core.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@v1.x/plugins/autoloader/prism-autoloader.min.js"></script>
+  </body>
+</html>
